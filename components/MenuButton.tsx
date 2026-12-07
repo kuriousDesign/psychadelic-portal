@@ -12,6 +12,9 @@ const LINKS = [
   { href: "/effects/fibonacci-ring", label: "Fibonacci Ring" },
   { href: "/effects/fractal-3d-wah", label: "3D Fractal Wah" },
   { href: "/effects/ink-bubble-tremelo", label: "Ink Bubble Tremelo" },
+  { href: "/effects/liquid-light-show", label: "Liquid Light Show" },
+  { href: "/effects/ink-monster", label: "Ink Monster" },
+  { href: "/effects/tornado", label: "Tornado" },
   { href: "/effects/warp-tunnel", label: "Warp Tunnel" },
 ];
 
